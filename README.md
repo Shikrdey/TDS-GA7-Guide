@@ -1,7 +1,6 @@
 # TDS 2026-09 GA7 — Study Guide
 
-A clean, personal-info-free walkthrough of **Graded Assignment 7** of *Tools in Data Science*
-(IIT Madras Online BSc). Week 7 is **"Security, from the Web up"** plus a few deployment
+A clean, personal-info-free walkthrough of **Graded Assignment 7** of *Tools in Data Science*. Week 7 is **"Security, from the Web up"** plus a few deployment
 and debugging tasks.
 
 This guide records **the approach, the reasoning and working code** for each of the 11
