@@ -39,8 +39,8 @@ start from scratch.
 - Read the **Rules of Engagement** before the security labs: only attack your own localhost targets.
 
 ## Contributors
-- **Claude (Claude Code — Anthropic)** — researched, solved and verified every question, wrote all the code and these guides.
-- Repository owner — ran the deployments, drove the browser steps, and reviewed the content.
+- **[Shikrdey](https://github.com/Shikrdey)** — author and maintainer; ran the deployments, drove the solving, and reviewed everything.
+- **Claude (Claude Code — Anthropic)** — pair-programmed the solutions, wrote the code and these guides.
 
 ## License
 MIT — use it freely. Educational material; contains no credentials or personal data.
