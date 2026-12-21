@@ -12,7 +12,12 @@ Hugging Face now returns **402 Payment Required** for Gradio/Docker Spaces on fr
 *"Static Spaces are free for everyone, but hosting Gradio and Docker Spaces on free cpu-basic
 requires a PRO subscription."* Non-PRO accounts also can't downgrade a Space to cpu-basic.
 
-**Free workaround — ZeroGPU** (free for everyone):
+**Exception — accounts older than 30 days:** this 402 only hits brand-new accounts. If your
+Hugging Face account is **more than ~30 days old**, free Gradio on `cpu-basic` works as before —
+no PRO needed and no ZeroGPU workaround. So the simplest fix is to deploy from an older account
+(or wait until yours ages past 30 days). The ZeroGPU route below is only needed on a fresh account.
+
+**Free workaround — ZeroGPU** (for brand-new accounts, free for everyone):
 - Set the Space hardware to **ZeroGPU**.
 - ZeroGPU refuses to start unless at least one function is decorated `@spaces.GPU`
   (error: *"No @spaces.GPU function detected during startup"*).
